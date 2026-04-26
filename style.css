@@ -1,0 +1,62 @@
+
+:root {
+  --primary-color: #000000;   /* Header background */
+  --secondary-color: #ffffff; /* Header text */
+  --tertiary-color: #ff0000;  /* Accent border */
+  --body-bg: #d9eaf7;
+
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+background-color: var(--primary-color);
+color: var(--secondary-color);
+text-align: center;
+padding:0.5cm;
+  width:100%;
+}
+ 
+.bio {
+background-color: var(--body-bg);
+padding:1.2cm;
+display:flex;
+flex: 1;
+}
+
+.text {
+ margin:0.302cm 0.4054;
+  padding:0.5cm;
+}
+
+.text p {
+  line-height:1.6;
+  font-size:1rem;
+  
+}
+
+.image h2 {
+  padding-bottom:0.25cm;
+}
+
+
+.image img {
+width:6cm;
+height:6cm;
+}
+
+.contact h2 {
+padding-bottom:0.206cm;  
+}
+
+a {
+color:var(--tertiary-color);
+}
