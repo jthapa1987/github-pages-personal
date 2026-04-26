@@ -57,7 +57,7 @@ It follows a clean layout using semantic HTML and custom CSS.
 
 ## 🌍 Live Site
 
-👉 **https://jthapa1987.github.io**
+👉 **https://jthapa1987.github.io/github-pages-personal/**
 
 ---
 
